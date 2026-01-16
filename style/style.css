@@ -1,0 +1,178 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Noto Serif", serif;
+}
+
+.container {
+  max-width: 1140px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* Navbar start here */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.nav_items {
+  display: flex;
+  gap: 48px;
+}
+.nav_items li {
+  list-style: none;
+}
+.nav_items a {
+  text-decoration: none;
+  color: #252432;
+}
+/* Navbar end */
+
+/* Hero section start here */
+
+.hero_section {
+  background: url("../assets/banner.png");
+  width: 100%;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  height: 533px;
+}
+.banner_content {
+  width: 570px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin: 0 auto;
+}
+.banner_content h1 {
+  font-size: 65px;
+  font-weight: 700;
+  color: #fff;
+}
+.banner_content span {
+  color: #e95a08;
+}
+.banner_content p {
+  color: #ffffff;
+  font-weight: normal;
+  font-size: 22px;
+  margin-top: 13px;
+}
+/* Hero section end here */
+
+/* Our Plants section start here */
+
+.our_plants {
+  margin-top: 119px;
+  padding-bottom: 100px;
+}
+
+.plants_content {
+  text-align: center;
+}
+
+.plants_content h1 {
+  font-weight: 700;
+  font-size: 50px;
+}
+.plants_content span {
+  color: #e95a08;
+}
+
+.plants_content p {
+  font-weight: normal;
+  font-size: 22px;
+  margin-top: 16px;
+}
+.plants_card_container {
+  margin-top: 49px;
+}
+.plants_cards {
+  display: flex;
+  gap: 20px;
+  padding-top: 30px;
+}
+.card_content {
+  text-align: center;
+}
+.card_content h6 {
+  font-size: 22px;
+  font-weight: 500;
+  padding-top: 30px;
+}
+
+.card_content h5 {
+  font-size: 22px;
+  font-weight: 700;
+  padding: 20px 0px 30px 0px;
+}
+
+.card_content button {
+  width: 100%;
+  height: 50px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  outline: none;
+  background: #e95a08;
+  color: #fff;
+}
+
+/* Our plants section end here */
+
+/* Flower and plants start here */
+
+.plants_flower {
+  display: flex;
+  gap: 60px;
+  align-items: center;
+}
+
+.flower_right h1 {
+  font-size: 50px;
+  font-weight: 700;
+  padding-bottom: 20px;
+}
+.flower_right ul {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.flower_right li {
+  font-size: 22px;
+  font-weight: normal;
+  color: #7b7c80;
+}
+
+/* Flower and plants end here */
+
+/* Footer end here */
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 110px;
+  padding-bottom: 15px;
+}
+
+.footer_left {
+  width: 350px;
+}
+.footer_left p {
+  font-weight: normal;
+  font-size: 22px;
+  padding-top: 15px;
+}
+/* Footer end here */
